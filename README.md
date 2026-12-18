@@ -303,11 +303,7 @@ SETUP:
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:176B87,50:123B5D,100:080E1A&height=130&section=footer" alt="Futuristic Footer"/>
 
-```text
-> SYSTEM: SHAHEERA_DEV
-> STATUS: ALWAYS_LEARNING
-> NEXT_MISSION: BUILD_SOMETHING_EXTRAORDINARY
-```
+
 
 <sub>Designed & engineered with curiosity. | © 2026 Shaheera Fatima</sub>
 
