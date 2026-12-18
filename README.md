@@ -68,15 +68,18 @@ Mindset: Learn. Experiment. Build.
 </p>
 
 <h3 align="center">Machine Learning & AI</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-8B7CFF?style=for-the-badge&logo=googlecolab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-38D9FF?style=for-the-badge&logo=openai&logoColor=black" />
+  <img src="https://img.shields.io/badge-MACHINE_LEARNING-8B7CFF?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge-ARTIFICIAL_INTELLIGENCE-38D9FF?style=for-the-badge&logo=openai&logoColor=black" />
+</p>
 
 </div>
 
