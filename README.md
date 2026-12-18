@@ -67,12 +67,16 @@ Mindset: Learn. Experiment. Build.
   <img src="https://skillicons.dev/icons?i=nodejs,git,github,vscode,linux" />
 </p>
 
-<h3 align="center">Machine Learning & Data Science</h3>
+<h3 align="center">Machine Learning & AI</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib,pytorch,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow" />
 </p>
 
-`[ CONSTANTLY UPGRADING MY SKILLS ]`
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-8B7CFF?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-38D9FF?style=for-the-badge&logo=openai&logoColor=black" />
+</p>
+
 
 </div>
 
