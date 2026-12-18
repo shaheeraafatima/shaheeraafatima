@@ -3,7 +3,7 @@
 
 <!-- FUTURISTIC AI & ROBOTICS HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080E1A,50:123B5D,100:176B87&height=220&section=header&text=SHAHEERA%20FATIMA&fontSize=48&fontColor=38D9FF&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20THE%20FUTURE&descAlignY=60&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080E1A,50:123B5D,100:176B87&height=220&section=header&text=SHAHEERA%20FATIMA&fontSize=48&fontColor=38D9FF&fontAlignY=38&animation=fadeIn&desc=BUILDING%20INTELLIGENCE%20%7C%20EXPLORING%20ROBOTICS%20%7C%20ENGINEERING%20TOMORROW&descAlignY=60&descSize=13"/>
 
 <br/>
 
@@ -11,15 +11,15 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=176B87&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=shaheeraafatima&style=for-the-badge&color=176B87&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=176B87&labelColor=080E1A&logo=github&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/followers/shaheeraafatima?style=for-the-badge&color=176B87&labelColor=080E1A&logo=github&label=FOLLOWERS" alt="Followers"/>
 &nbsp;
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&color=38D9FF&labelColor=080E1A&logo=github&label=STARS"/>
+<img src="https://img.shields.io/github/stars/shaheeraafatima?style=for-the-badge&color=38D9FF&labelColor=080E1A&logo=github&label=STARS" alt="Stars"/>
 
 <br/><br/>
 
-`[ SYSTEM STATUS: ONLINE ]` &nbsp; ` [ MODE: LEARNING & BUILDING ]`
+`[ SYSTEM STATUS: ONLINE ]` &nbsp; `[ MODE: LEARNING & BUILDING ]`
 
 </div>
 
@@ -29,14 +29,13 @@
 
 <h2 align="center">◈ ABOUT THE ENGINEER</h2>
 
-<table align="center" border="0">
-<tr>
-<td width="65%" valign="middle">
+<div align="center">
 
 ```yaml
 name: Shaheera Fatima
 role: Computer Systems Engineering Student
-university: NED University
+university: NED University of Engineering & Technology
+
 interests:
   - Artificial Intelligence
   - Machine Learning
@@ -51,15 +50,13 @@ currently_learning:
 mindset: Learn. Experiment. Build.
 ```
 
+</div>
+
 I'm a Computer Systems Engineering student fascinated by the intersection of software, intelligence, and engineering.
 
 I enjoy exploring how intelligent systems work, solving programming challenges, and turning ideas into functional projects.
 
 My goal is to develop the skills to build intelligent applications and explore the exciting world of robotics and AI.
-
-
-</tr>
-</table>
 
 ---
 
@@ -71,15 +68,15 @@ My goal is to develop the skills to build intelligent applications and explore t
 
 ### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" alt="Programming Languages"/>
 
 ### DEVELOPMENT TOOLS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,visualstudio&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,visualstudio&theme=dark" alt="Development Tools"/>
 
 ### AI & MACHINE LEARNING
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow&theme=dark" alt="AI and Machine Learning"/>
 
 <br/>
 
@@ -194,17 +191,17 @@ A Machine Learning model designed to predict student grades using academic perfo
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shaheeraafatima&show_icons=true&hide_border=true&bg_color=080E1A&title_color=38D9FF&icon_color=8B7CFF&text_color=A8C8DC&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shaheeraafatima&show_icons=true&hide_border=true&bg_color=080E1A&title_color=38D9FF&icon_color=8B7CFF&text_color=A8C8DC&include_all_commits=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaheeraafatima&layout=compact&hide_border=true&bg_color=080E1A&title_color=38D9FF&text_color=A8C8DC"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=shaheeraafatima&theme=transparent&hide_border=true&background=080E1A&stroke=176B87&ring=38D9FF&fire=8B7CFF&currStreakLabel=38D9FF&sideLabels=A8C8DC&dates=7897AD&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaheeraafatima&layout=compact&hide_border=true&bg_color=080E1A&title_color=38D9FF&text_color=A8C8DC" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaheeraafatima&bg_color=080E1A&color=A8C8DC&line=38D9FF&point=8B7CFF&area=true&area_color=123B5D&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=shaheeraafatima&theme=transparent&hide_border=true&background=080E1A&stroke=176B87&ring=38D9FF&fire=8B7CFF&currStreakLabel=38D9FF&sideLabels=A8C8DC&dates=7897AD&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaheeraafatima&bg_color=080E1A&color=A8C8DC&line=38D9FF&point=8B7CFF&area=true&area_color=123B5D&hide_border=true" alt="GitHub Activity Graph"/>
 
 </div>
 
@@ -220,14 +217,17 @@ A Machine Learning model designed to predict student grades using academic perfo
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/shaheeraafatima/shaheeraafatima/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 <!--
 GITHUB SNAKE ACTION SETUP:
 
-Create .github/workflows/snake.yml
+Create this file:
+.github/workflows/snake.yml
+
+Paste the following:
 
 name: Generate Contribution Snake
 
@@ -249,7 +249,7 @@ jobs:
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: YOUR_USERNAME
+          github_user_name: shaheeraafatima
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
@@ -262,9 +262,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-Enable read/write permissions in:
-Settings > Actions > General.
-Run the workflow once manually.
+SETUP:
+1. Open repository Settings.
+2. Navigate to Actions > General.
+3. Under Workflow permissions, select Read and write permissions.
+4. Save changes.
+5. Open Actions tab.
+6. Run Generate Contribution Snake manually.
+7. Wait for the workflow to finish.
 -->
 
 ---
@@ -279,16 +284,14 @@ Run the workflow once manually.
 
 <br/><br/>
 
-<a href=https://www.linkedin.com/in/shaheera-fatima>
-<img src="https://img.shields.io/badge/LINKEDIN-176B87?style=for-the-badge&logo=linkedin&logoColor=38D9FF"/>
+<a href="https://www.linkedin.com/in/shaheera-fatima">
+<img src="https://img.shields.io/badge/LINKEDIN-176B87?style=for-the-badge&logo=linkedin&logoColor=38D9FF" alt="LinkedIn"/>
 </a>
-
 
 <br/><br/>
 
-
-<a href=mailto:shaheeraafatima@gmail.com>
-<img src="https://img.shields.io/badge/EMAIL-123B5D?style=for-the-badge&logo=gmail&logoColor=38D9FF"/>
+<a href="mailto:shaheeraafatima@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-123B5D?style=for-the-badge&logo=gmail&logoColor=38D9FF" alt="Email"/>
 </a>
 
 </div>
@@ -299,7 +302,7 @@ Run the workflow once manually.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:176B87,50:123B5D,100:080E1A&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:176B87,50:123B5D,100:080E1A&height=130&section=footer" alt="Futuristic Footer"/>
 
 ```text
 > SYSTEM: SHAHEERA_DEV
@@ -310,19 +313,3 @@ Run the workflow once manually.
 <sub>Designed & engineered with curiosity. | © 2026 Shaheera Fatima</sub>
 
 </div>
-
-
-<!--
-**shaheeraafatima/shaheeraafatima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
