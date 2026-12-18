@@ -195,15 +195,17 @@ A Machine Learning model designed to predict student grades using academic perfo
 <br/><br/>
 
 
+
 <h2 align="center">📊 GITHUB ACTIVITY</h2>
 
 <p align="center">
   <img
     width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=shaheeraafatima&bg_color=080E1A&color=38D9FF&line=8B7CFF&point=FFFFFF&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shaheeraafatima&bg_color=080E1A&color=38D9FF&line=8B7CFF&point=FFFFFF&area=true&hide_border=true"
     alt="GitHub Activity Graph"
   />
 </p>
+
 
 
 </div>
