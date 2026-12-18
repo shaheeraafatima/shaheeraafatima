@@ -32,53 +32,45 @@
 <div align="center">
 
 ```yaml
-name: Shaheera Fatima
-role: Computer Systems Engineering Student
-university: NED University of Engineering & Technology
+Name: Shaheera Fatima
+Role: Computer Systems Engineering Student
+University: NED University of Engineering & Technology
 
-interests:
+Interests:
   - Artificial Intelligence
   - Machine Learning
   - Robotics
   - Intelligent Systems
 
-currently_learning:
+Currently_learning:
   - Machine Learning
   - Data Science
   - AI Development
 
-mindset: Learn. Experiment. Build.
+Mindset: Learn. Experiment. Build.
 ```
 
 </div>
 
-I'm a Computer Systems Engineering student fascinated by the intersection of software, intelligence, and engineering.
-
-I enjoy exploring how intelligent systems work, solving programming challenges, and turning ideas into functional projects.
-
-My goal is to develop the skills to build intelligent applications and explore the exciting world of robotics and AI.
-
 ---
 
 <!-- TECH STACK -->
+<h2 align="center">⚙️ TECH STACK</h2>
 
-<h2 align="center">◈ TECHNOLOGY ARSENAL</h2>
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js" />
+</p>
 
-<div align="center">
+<h3 align="center">Frameworks & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,git,github,vscode,linux" />
+</p>
 
-### PROGRAMMING LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" alt="Programming Languages"/>
-
-### DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,visualstudio&theme=dark" alt="Development Tools"/>
-
-### AI & MACHINE LEARNING
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow&theme=dark" alt="AI and Machine Learning"/>
-
-<br/>
+<h3 align="center">Machine Learning & Data Science</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib,pytorch,tensorflow" />
+</p>
 
 `[ CONSTANTLY UPGRADING MY SKILLS ]`
 
@@ -201,7 +193,13 @@ A Machine Learning model designed to predict student grades using academic perfo
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaheeraafatima&bg_color=080E1A&color=A8C8DC&line=38D9FF&point=8B7CFF&area=true&area_color=123B5D&hide_border=true" alt="GitHub Activity Graph"/>
+<h2 align="center">📊 GITHUB ACTIVITY</h2>
+
+<p align="center">
+  <img width="95%"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=shaheeraafatima&bg_color=080E1A&color=38D9FF&line=8B7CFF&point=FFFFFF&area=true&hide_border=true"
+  alt="GitHub Activity Graph" />
+</p>
 
 </div>
 
