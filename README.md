@@ -73,13 +73,7 @@ Mindset: Learn. Experiment. Build.
   <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge-MACHINE_LEARNING-8B7CFF?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge-ARTIFICIAL_INTELLIGENCE-38D9FF?style=for-the-badge&logo=openai&logoColor=black" />
-</p>
 
 </div>
 
