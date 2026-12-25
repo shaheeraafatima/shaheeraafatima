@@ -139,15 +139,13 @@ Mindset: Learn. Experiment. Build.
 
 </td>
 </tr>
-</table>
+
 <tr>
 <td width="50%" valign="top">
 
 <h3 align="center">05. Ahoy! The Lost Isles</h3>
 
-<p align="center">
-A low-poly 3D pirate adventure game focused on exploration and treasure hunting.
-</p>
+<p align="center">A low-poly 3D pirate adventure game focused on exploration and treasure hunting.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/STATUS-COMPLETED-176B87?style=flat-square"/>
@@ -158,13 +156,13 @@ A low-poly 3D pirate adventure game focused on exploration and treasure hunting.
 <td width="50%" valign="top">
 </td>
 </tr>
+</table>
 <!-- CURRENTLY IN DEVELOPMENT -->
-
-<h3 align="center">// CURRENTLY IN DEVELOPMENT</h3>
+### // CURRENTLY IN DEVELOPMENT
 
 <table align="center">
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 <h3 align="center">06. Student Grade Predictor</h3>
 
@@ -178,11 +176,8 @@ A Machine Learning model designed to predict student grades using academic perfo
 </p>
 
 </td>
-<td width="50%" valign="top">
-</td>
 </tr>
 </table>
----
 
 <!-- GITHUB ANALYTICS -->
 
