@@ -93,9 +93,9 @@ Mindset: Learn. Experiment. Build.
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">01. Hospital Management System</h3>
+<h3 align="center">01. Clinical Management System</h3>
 
-<p align="center">A software system designed to organize hospital operations and manage patient-related information.</p>
+<p align="center">A software system designed to streamline clinical operations, manage patient records, and organize healthcare services.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/STATUS-COMPLETED-176B87?style=flat-square"/>
@@ -140,10 +140,6 @@ Mindset: Learn. Experiment. Build.
 </td>
 </tr>
 </table>
-
-### // CURRENTLY IN DEVELOPMENT
-
-<table align="center">
 <tr>
 <td width="50%" valign="top">
 
@@ -154,11 +150,20 @@ A low-poly 3D pirate adventure game focused on exploration and treasure hunting.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-38D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-COMPLETED-176B87?style=flat-square"/>
 <img src="https://img.shields.io/badge/DOMAIN-GAME_DEV-123B5D?style=flat-square"/>
 </p>
 
 </td>
+<td width="50%" valign="top">
+</td>
+</tr>
+<!-- CURRENTLY IN DEVELOPMENT -->
+
+<h3 align="center">// CURRENTLY IN DEVELOPMENT</h3>
+
+<table align="center">
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">06. Student Grade Predictor</h3>
@@ -173,9 +178,10 @@ A Machine Learning model designed to predict student grades using academic perfo
 </p>
 
 </td>
+<td width="50%" valign="top">
+</td>
 </tr>
 </table>
-
 ---
 
 <!-- GITHUB ANALYTICS -->
