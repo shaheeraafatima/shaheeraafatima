@@ -187,7 +187,7 @@ A Machine Learning model designed to predict student grades using academic perfo
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shaheeraafatima&show_icons=true&hide_border=true&bg_color=080E1A&title_color=38D9FF&icon_color=8B7CFF&text_color=A8C8DC&include_all_commits=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaheeraafatima&layout=compact&hide_border=true&bg_color=080E1A&title_color=38D9FF&text_color=A8C8DC" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaheeraafatima&layout=compact&hide_border=true&bg_color=080E1A&title_color=38D9FF&text_color=A8C8DC&langs_count=10" />
 
 <br/><br/>
 
